@@ -2,7 +2,7 @@
 import './index.css'
 
 const LatestMatch = props => {
-  const {latestMatchData} = props
+  const {latestMatch} = props
   const {
     competingTeam,
     date,
@@ -13,7 +13,7 @@ const LatestMatch = props => {
     secondInnings,
     manOfTheMatch,
     umpires,
-  } = latestMatchData
+  } = latestMatch
 
   return (
     <div className="latest-match-container">
@@ -32,13 +32,13 @@ const LatestMatch = props => {
             alt={`latest match ${competingTeam}`}
           />
         </div>
-        <hr className="separator" />
+        <hr className="seperator" />
         <div className="latest-match-details-2">
           <p className="latest-match-details-label">First Innings</p>
           <p className="latest-match-details-value">{firstInnings}</p>
           <p className="latest-match-details-label">Second Innings</p>
           <p className="latest-match-details-value">{secondInnings}</p>
-          <p className="latest-match-details-label">Man Of The Match</p>
+          <p className="latest-match-details-label">Man of the Match</p>
           <p className="latest-match-details-value">{manOfTheMatch}</p>
           <p className="latest-match-details-label">Umpires</p>
           <p className="latest-match-details-value">{umpires}</p>
@@ -47,5 +47,4 @@ const LatestMatch = props => {
     </div>
   )
 }
-
 export default LatestMatch
